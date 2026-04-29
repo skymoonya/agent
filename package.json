@@ -1,0 +1,30 @@
+{
+  "name": "harness-code-agent",
+  "version": "1.0.0",
+  "description": "A TypeScript code agent based on Harness Engineering best practices",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "lint": "echo 'No linter configured'",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "ai-agent",
+    "harness-engineering",
+    "typescript",
+    "llm"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "glob": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.6.3"
+  }
+}
